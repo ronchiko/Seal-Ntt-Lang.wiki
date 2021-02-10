@@ -4,7 +4,7 @@ Seal Ntt is a definition language designed to be simple to implement and embed w
 Its was initially designed to define template objects for video games, but it can used for other purposes. 
 
 ## Pages
-* Syntax
-* Embedding
+* [Syntax](https://github.com/ronchiko/Seal-Ntt-Lang/wiki/Syntax)
+* [Embedding](https://github.com/ronchiko/Seal-Ntt-Lang/wiki/Embedding)
 
 
