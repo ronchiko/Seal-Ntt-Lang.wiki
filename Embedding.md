@@ -19,7 +19,7 @@ To begin using Seal-Ntt in your program, install and build the library, and the 
 After that is done, you can import the header `<seal.ntt.h>` that has the interface to interacting with the Seal Ntt parser.
 
 Before you can start using the parser you need to initialize it, you can do that with: `int SealNtt_Init(int)`.
-To free all the memory used by the parser you can use `void SealNtt_Quit(void)`
+To free all the memory used by the parser you can use `void SealNtt_Cleanup(void)`
 
 So, the code that uses Seal-Ntt should look this:
 ```
@@ -28,7 +28,7 @@ void func(void){
    
    // do stuff....
 
-   SealNtt_Quit();
+   SealNtt_Cleanup();
 }
 ```
 
@@ -108,7 +108,7 @@ The sytnax to add new a type is pretty straight forwards
 int type = SealNtt_NewType();
 ``` 
 This will give you a new number, that should be associated with a new type and is unique. I recommend storing those values as global variables so the can be used in your handlers and functions.
-Notice that calling `SealNtt_Quit` you should recall `SealNtt_NewType` to reregister all types.
+Notice that calling `SealNtt_Cleanup` you should recall `SealNtt_NewType` to reregister all types.
 
 ## Functions
 
